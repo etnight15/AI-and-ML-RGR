@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cartpole_rs",
+    "file": "cartpole_rs.npz",
+    "title": "CartPole: случайный поиск",
+    "env": "CartPole-v1",
+    "algorithm": "random_search",
+    "seed": 34100,
+    "stochastic": false,
+    "eval_mean": 500.0,
+    "about": "Случайный поиск линейной политики в среде CartPole-v1."
+  },
+  {
+    "id": "cartpole_hc_zeros",
+    "file": "cartpole_hc_zeros.npz",
+    "title": "CartPole: восхождение, нулевые веса",
+    "env": "CartPole-v1",
+    "algorithm": "hill_climbing",
+    "seed": 34200,
+    "stochastic": false,
+    "eval_mean": 500.0,
+    "about": "Восхождение на вершину, старт «zeros», адаптивный шум 0.01."
+  },
+  {
+    "id": "cartpole_hc_small",
+    "file": "cartpole_hc_small.npz",
+    "title": "CartPole: восхождение, малые случайные веса",
+    "env": "CartPole-v1",
+    "algorithm": "hill_climbing",
+    "seed": 34202,
+    "stochastic": false,
+    "eval_mean": 500.0,
+    "about": "Восхождение на вершину, старт «small», адаптивный шум 0.01."
+  },
+  {
+    "id": "cartpole_hc_uniform",
+    "file": "cartpole_hc_uniform.npz",
+    "title": "CartPole: восхождение, веса U(0, 1)",
+    "env": "CartPole-v1",
+    "algorithm": "hill_climbing",
+    "seed": 34201,
+    "stochastic": false,
+    "eval_mean": 500.0,
+    "about": "Восхождение на вершину, старт «uniform», адаптивный шум 0.01."
+  },
+  {
+    "id": "cartpole_pg",
+    "file": "cartpole_pg.npz",
+    "title": "CartPole: градиент стратегии",
+    "env": "CartPole-v1",
+    "algorithm": "policy_gradient",
+    "seed": 34403,
+    "stochastic": true,
+    "eval_mean": 400.43333333333334,
+    "about": "Градиент стратегии, линейная softmax-политика, скорость обучения 0.01."
+  },
+  {
+    "id": "acrobot_rs",
+    "file": "acrobot_rs.npz",
+    "title": "Acrobot: случайный поиск",
+    "env": "Acrobot-v1",
+    "algorithm": "random_search",
+    "seed": 34504,
+    "stochastic": false,
+    "eval_mean": -81.05,
+    "about": "Случайный поиск линейной политики в среде Acrobot-v1."
+  }
+]

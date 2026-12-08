@@ -1,0 +1,2853 @@
+{
+  "meta": {
+    "variant": 34,
+    "quick": 0,
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "n_eval_cartpole": 30,
+    "n_eval_acrobot": 20,
+    "cartpole": {
+      "id": "CartPole-v1",
+      "max_episode_steps": 500,
+      "reward_threshold": 475.0,
+      "n_state": 4,
+      "n_action": 2,
+      "observation_low": [
+        -4.800000190734863,
+        null,
+        -0.41887903213500977,
+        null
+      ],
+      "observation_high": [
+        4.800000190734863,
+        null,
+        0.41887903213500977,
+        null
+      ],
+      "gravity": 9.8,
+      "masscart": 1.0,
+      "masspole": 0.1,
+      "length": 0.5,
+      "force_mag": 10.0,
+      "tau": 0.02,
+      "theta_threshold_radians": 0.20943951023931953,
+      "x_threshold": 2.4
+    },
+    "acrobot": {
+      "id": "Acrobot-v1",
+      "max_episode_steps": 500,
+      "reward_threshold": -100.0,
+      "n_state": 6,
+      "n_action": 3,
+      "observation_low": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -12.566370964050293,
+        -28.274333953857422
+      ],
+      "observation_high": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        12.566370964050293,
+        28.274333953857422
+      ],
+      "LINK_LENGTH_1": 1.0,
+      "LINK_LENGTH_2": 1.0,
+      "LINK_MASS_1": 1.0,
+      "LINK_MASS_2": 1.0,
+      "LINK_COM_POS_1": 0.5,
+      "LINK_COM_POS_2": 0.5,
+      "LINK_MOI": 1.0,
+      "MAX_VEL_1": 12.566370614359172,
+      "MAX_VEL_2": 28.274333882308138,
+      "torque_noise_max": 0.0,
+      "dt": 0.2,
+      "AVAIL_TORQUE": [
+        -1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "init": {
+      "zeros": "нулевая матрица",
+      "small": "независимые N(0, 0.01)",
+      "uniform": "независимые U(0, 1)"
+    },
+    "noise": "noise_scale * U(0, 1), шум неотрицательный",
+    "adaptive_rule": "успех: noise = max(noise/2, 1e-4); неудача: noise = min(noise*2, 2)"
+  },
+  "runs": [
+    {
+      "solved_at": 2,
+      "train_best": 500.0,
+      "train_mean": 65.163,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "random_search",
+      "group": "rs_cartpole",
+      "seed": 34100,
+      "episodes": 1000,
+      "time_sec": 2.739,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 15,
+      "train_best": 500.0,
+      "train_mean": 65.744,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "random_search",
+      "group": "rs_cartpole",
+      "seed": 34101,
+      "episodes": 1000,
+      "time_sec": 2.802,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 10,
+      "train_best": 500.0,
+      "train_mean": 55.663,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 487.8,
+          "eval_std": 31.656910777901246,
+          "eval_min": 388.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8666666666666667,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": 487.8,
+          "eval_std": 31.656910777901246,
+          "eval_min": 388.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8666666666666667,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": 487.8,
+          "eval_std": 31.656910777901246,
+          "eval_min": 388.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8666666666666667,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "random_search",
+      "group": "rs_cartpole",
+      "seed": 34102,
+      "episodes": 1000,
+      "time_sec": 2.412,
+      "final_eval": {
+        "eval_mean": 487.8,
+        "eval_std": 31.656910777901246,
+        "eval_min": 388.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8666666666666667,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 19,
+      "train_best": 500.0,
+      "train_mean": 62.219,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 432.43333333333334,
+          "eval_std": 151.2117022220466,
+          "eval_min": 78.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 432.43333333333334,
+          "eval_std": 151.2117022220466,
+          "eval_min": 78.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        },
+        "1000": {
+          "eval_mean": 432.43333333333334,
+          "eval_std": 151.2117022220466,
+          "eval_min": 78.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "random_search",
+      "group": "rs_cartpole",
+      "seed": 34103,
+      "episodes": 1000,
+      "time_sec": 2.619,
+      "final_eval": {
+        "eval_mean": 432.43333333333334,
+        "eval_std": 151.2117022220466,
+        "eval_min": 78.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8333333333333334,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 33,
+      "train_best": 500.0,
+      "train_mean": 63.382,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 188.03333333333333,
+          "eval_std": 109.8485270219355,
+          "eval_min": 70.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 188.03333333333333,
+          "eval_std": 109.8485270219355,
+          "eval_min": 70.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        },
+        "1000": {
+          "eval_mean": 188.03333333333333,
+          "eval_std": 109.8485270219355,
+          "eval_min": 70.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "random_search",
+      "group": "rs_cartpole",
+      "seed": 34104,
+      "episodes": 1000,
+      "time_sec": 2.713,
+      "final_eval": {
+        "eval_mean": 188.03333333333333,
+        "eval_std": 109.8485270219355,
+        "eval_min": 70.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.03333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 11,
+      "train_best": 500.0,
+      "train_mean": 483.01,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34200,
+      "episodes": 300,
+      "init": "zeros",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.94,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 340.93333333333334,
+        "eval_std": 182.4545483736216,
+        "eval_min": 101.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.5666666666666667,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 23,
+      "train_best": 500.0,
+      "train_mean": 470.70666666666665,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34201,
+      "episodes": 300,
+      "init": "zeros",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.779,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 405.0,
+        "eval_std": 99.22835616227181,
+        "eval_min": 238.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.3333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 34,
+      "train_best": 500.0,
+      "train_mean": 314.73333333333335,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 370.8,
+          "eval_std": 183.37255338063363,
+          "eval_min": 76.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.6666666666666666,
+          "success": 0
+        },
+        "300": {
+          "eval_mean": 370.96666666666664,
+          "eval_std": 183.13100653782132,
+          "eval_min": 76.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.6666666666666666,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34202,
+      "episodes": 300,
+      "init": "zeros",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 3.904,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 370.96666666666664,
+        "eval_std": 183.13100653782132,
+        "eval_min": 76.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.6666666666666666,
+        "success": 0
+      },
+      "first_full_eval": {
+        "eval_mean": 181.33333333333334,
+        "eval_std": 126.19808063340565,
+        "eval_min": 51.0,
+        "eval_max": 474.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 13,
+      "train_best": 500.0,
+      "train_mean": 377.22333333333336,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 438.96666666666664,
+          "eval_std": 136.6583290139642,
+          "eval_min": 116.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        },
+        "300": {
+          "eval_mean": 438.96666666666664,
+          "eval_std": 136.6583290139642,
+          "eval_min": 116.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34203,
+      "episodes": 300,
+      "init": "zeros",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 4.716,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 438.96666666666664,
+        "eval_std": 136.6583290139642,
+        "eval_min": 116.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8333333333333334,
+        "success": 0
+      },
+      "first_full_eval": {
+        "eval_mean": 398.5,
+        "eval_std": 95.88630420103453,
+        "eval_min": 247.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.36666666666666664,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 15,
+      "train_best": 500.0,
+      "train_mean": 481.3233333333333,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34204,
+      "episodes": 300,
+      "init": "zeros",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.941,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 25,
+      "train_best": 500.0,
+      "train_mean": 388.2733333333333,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 437.93333333333334,
+          "eval_std": 115.25419250026825,
+          "eval_min": 182.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.7666666666666667,
+          "success": 0
+        },
+        "300": {
+          "eval_mean": 437.8,
+          "eval_std": 115.74840531658886,
+          "eval_min": 182.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.7666666666666667,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34200,
+      "episodes": 300,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 4.771,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 437.8,
+        "eval_std": 115.74840531658886,
+        "eval_min": 182.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.7666666666666667,
+        "success": 0
+      },
+      "first_full_eval": {
+        "eval_mean": 288.1666666666667,
+        "eval_std": 199.01575872835352,
+        "eval_min": 73.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.4666666666666667,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 29,
+      "train_best": 500.0,
+      "train_mean": 397.07666666666665,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 453.56666666666666,
+          "eval_std": 139.30127621653565,
+          "eval_min": 33.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.9,
+          "success": 0
+        },
+        "300": {
+          "eval_mean": 453.56666666666666,
+          "eval_std": 139.30127621653565,
+          "eval_min": 33.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.9,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34201,
+      "episodes": 300,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 4.86,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 453.56666666666666,
+        "eval_std": 139.30127621653565,
+        "eval_min": 33.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.9,
+        "success": 0
+      },
+      "first_full_eval": {
+        "eval_mean": 429.56666666666666,
+        "eval_std": 91.27310057672462,
+        "eval_min": 239.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.5666666666666667,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 24,
+      "train_best": 500.0,
+      "train_mean": 464.18,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34202,
+      "episodes": 300,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.698,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 37,
+      "train_best": 500.0,
+      "train_mean": 443.1066666666667,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34203,
+      "episodes": 300,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.457,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 13,
+      "train_best": 500.0,
+      "train_mean": 468.5833333333333,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 475.93333333333334,
+          "eval_std": 36.29227037385357,
+          "eval_min": 364.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.5666666666666667,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 476.2,
+          "eval_std": 35.17044213540683,
+          "eval_min": 367.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.5666666666666667,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34204,
+      "episodes": 300,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.719,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 476.2,
+        "eval_std": 35.17044213540683,
+        "eval_min": 367.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.5666666666666667,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 424.56666666666666,
+        "eval_std": 81.58990269771267,
+        "eval_min": 271.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.4,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 26,
+      "train_best": 500.0,
+      "train_mean": 283.67,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 320.3666666666667,
+          "eval_std": 205.94003711976185,
+          "eval_min": 58.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.5666666666666667,
+          "success": 0
+        },
+        "300": {
+          "eval_mean": 347.73333333333335,
+          "eval_std": 200.45447252569738,
+          "eval_min": 58.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.6333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34200,
+      "episodes": 300,
+      "init": "uniform",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 3.51,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 347.73333333333335,
+        "eval_std": 200.45447252569738,
+        "eval_min": 58.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.6333333333333333,
+        "success": 0
+      },
+      "first_full_eval": {
+        "eval_mean": 309.1333333333333,
+        "eval_std": 204.52167502628063,
+        "eval_min": 61.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.5333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 18,
+      "train_best": 500.0,
+      "train_mean": 478.3,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34201,
+      "episodes": 300,
+      "init": "uniform",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 6.008,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 34,
+      "train_best": 500.0,
+      "train_mean": 442.1066666666667,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34202,
+      "episodes": 300,
+      "init": "uniform",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.469,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 365.2,
+        "eval_std": 90.88762291973535,
+        "eval_min": 241.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.2,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 34,
+      "train_best": 500.0,
+      "train_mean": 436.15,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34203,
+      "episodes": 300,
+      "init": "uniform",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.315,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 425.23333333333335,
+        "eval_std": 158.63788604519698,
+        "eval_min": 58.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.7666666666666667,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 29,
+      "train_best": 500.0,
+      "train_mean": 457.25,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 498.7,
+          "eval_std": 5.000999900019995,
+          "eval_min": 476.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.9333333333333333,
+          "success": 1
+        },
+        "300": {
+          "eval_mean": 498.5,
+          "eval_std": 5.649483752226097,
+          "eval_min": 475.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.9333333333333333,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_init",
+      "seed": 34204,
+      "episodes": 300,
+      "init": "uniform",
+      "noise": 0.01,
+      "adaptive": 1,
+      "time_sec": 5.573,
+      "final_noise": 0.0001,
+      "final_eval": {
+        "eval_mean": 498.5,
+        "eval_std": 5.649483752226097,
+        "eval_min": 475.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.9333333333333333,
+        "success": 1
+      },
+      "first_full_eval": {
+        "eval_mean": 451.8666666666667,
+        "eval_std": 80.88087261865785,
+        "eval_min": 280.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.7,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 25,
+      "train_best": 500.0,
+      "train_mean": 361.54,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 424.8666666666667,
+          "eval_std": 150.69875764436662,
+          "eval_min": 95.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34300,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 0,
+      "time_sec": 3.678,
+      "final_noise": 0.01,
+      "final_eval": {
+        "eval_mean": 424.8666666666667,
+        "eval_std": 150.69875764436662,
+        "eval_min": 95.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 81,
+      "train_best": 500.0,
+      "train_mean": 282.456,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 488.53333333333336,
+          "eval_std": 23.002511940124183,
+          "eval_min": 408.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.7,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34301,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 0,
+      "time_sec": 2.867,
+      "final_noise": 0.01,
+      "final_eval": {
+        "eval_mean": 488.53333333333336,
+        "eval_std": 23.002511940124183,
+        "eval_min": 408.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.7,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 41,
+      "train_best": 500.0,
+      "train_mean": 357.68,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34302,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 0,
+      "time_sec": 3.605,
+      "final_noise": 0.01,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 13,
+      "train_best": 500.0,
+      "train_mean": 324.324,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 256.46666666666664,
+          "eval_std": 173.2079161650016,
+          "eval_min": 94.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.3333333333333333,
+          "success": 0
+        },
+        "250": {
+          "eval_mean": 444.73333333333335,
+          "eval_std": 81.10566496175768,
+          "eval_min": 279.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.5,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34303,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 0,
+      "time_sec": 3.28,
+      "final_noise": 0.01,
+      "final_eval": {
+        "eval_mean": 444.73333333333335,
+        "eval_std": 81.10566496175768,
+        "eval_min": 279.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.5,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 24,
+      "train_best": 500.0,
+      "train_mean": 328.444,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 224.76666666666668,
+          "eval_std": 195.36370924224613,
+          "eval_min": 58.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.3333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34304,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.01,
+      "adaptive": 0,
+      "time_sec": 3.454,
+      "final_noise": 0.01,
+      "final_eval": {
+        "eval_mean": 224.76666666666668,
+        "eval_std": 195.36370924224613,
+        "eval_min": 58.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.3333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 7,
+      "train_best": 500.0,
+      "train_mean": 338.824,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 455.73333333333335,
+          "eval_std": 108.02065646080021,
+          "eval_min": 152.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8333333333333334,
+          "success": 0
+        },
+        "250": {
+          "eval_mean": 423.6,
+          "eval_std": 153.2472076961491,
+          "eval_min": 85.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34300,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.1,
+      "adaptive": 0,
+      "time_sec": 3.498,
+      "final_noise": 0.1,
+      "final_eval": {
+        "eval_mean": 423.6,
+        "eval_std": 153.2472076961491,
+        "eval_min": 85.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 22,
+      "train_best": 500.0,
+      "train_mean": 278.32,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 357.3,
+          "eval_std": 188.14677780924126,
+          "eval_min": 71.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.6333333333333333,
+          "success": 0
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34301,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.1,
+      "adaptive": 0,
+      "time_sec": 2.855,
+      "final_noise": 0.1,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 35,
+      "train_best": 500.0,
+      "train_mean": 331.632,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34302,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.1,
+      "adaptive": 0,
+      "time_sec": 3.46,
+      "final_noise": 0.1,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 13,
+      "train_best": 500.0,
+      "train_mean": 362.456,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 341.1666666666667,
+          "eval_std": 171.16835442205885,
+          "eval_min": 117.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.5333333333333333,
+          "success": 0
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34303,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.1,
+      "adaptive": 0,
+      "time_sec": 3.69,
+      "final_noise": 0.1,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 4,
+      "train_best": 500.0,
+      "train_mean": 376.608,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 223.33333333333334,
+          "eval_std": 196.38641048255406,
+          "eval_min": 58.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.3333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34304,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.1,
+      "adaptive": 0,
+      "time_sec": 3.842,
+      "final_noise": 0.1,
+      "final_eval": {
+        "eval_mean": 223.33333333333334,
+        "eval_std": 196.38641048255406,
+        "eval_min": 58.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.3333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 18,
+      "train_best": 500.0,
+      "train_mean": 325.34,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 423.53333333333336,
+          "eval_std": 153.30530178554022,
+          "eval_min": 94.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34300,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.5,
+      "adaptive": 0,
+      "time_sec": 3.397,
+      "final_noise": 0.5,
+      "final_eval": {
+        "eval_mean": 423.53333333333336,
+        "eval_std": 153.30530178554022,
+        "eval_min": 94.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.8,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 15,
+      "train_best": 500.0,
+      "train_mean": 380.828,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 490.06666666666666,
+          "eval_std": 22.58160509992345,
+          "eval_min": 425.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.8,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34301,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.5,
+      "adaptive": 0,
+      "time_sec": 3.863,
+      "final_noise": 0.5,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 35,
+      "train_best": 500.0,
+      "train_mean": 288.868,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34302,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.5,
+      "adaptive": 0,
+      "time_sec": 2.939,
+      "final_noise": 0.5,
+      "final_eval": {
+        "eval_mean": 500.0,
+        "eval_std": 0.0,
+        "eval_min": 500.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 1.0,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 18,
+      "train_best": 500.0,
+      "train_mean": 326.184,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 395.1333333333333,
+          "eval_std": 148.95496709483112,
+          "eval_min": 154.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.6666666666666666,
+          "success": 0
+        },
+        "250": {
+          "eval_mean": 406.53333333333336,
+          "eval_std": 101.42147482439584,
+          "eval_min": 226.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.3333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34303,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.5,
+      "adaptive": 0,
+      "time_sec": 3.363,
+      "final_noise": 0.5,
+      "final_eval": {
+        "eval_mean": 406.53333333333336,
+        "eval_std": 101.42147482439584,
+        "eval_min": 226.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.3333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 29,
+      "train_best": 500.0,
+      "train_mean": 356.564,
+      "checkpoints": {
+        "100": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "250": {
+          "eval_mean": 223.6,
+          "eval_std": 196.19932042016183,
+          "eval_min": 58.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.3333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "hill_climbing",
+      "group": "hc_noise",
+      "seed": 34304,
+      "episodes": 250,
+      "init": "small",
+      "noise": 0.5,
+      "adaptive": 0,
+      "time_sec": 3.637,
+      "final_noise": 0.5,
+      "final_eval": {
+        "eval_mean": 223.6,
+        "eval_std": 196.19932042016183,
+        "eval_min": 58.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.3333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 182.0,
+      "train_mean": 39.758,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 74.3,
+          "eval_std": 15.985722796712489,
+          "eval_min": 53.0,
+          "eval_max": 109.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 232.8,
+          "eval_std": 41.516583032165194,
+          "eval_min": 160.0,
+          "eval_max": 322.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34400,
+      "episodes": 500,
+      "lr": 0.0001,
+      "time_sec": 3.049,
+      "weight_abs_mean": 0.7615940570831299,
+      "final_eval": {
+        "eval_mean": 232.8,
+        "eval_std": 41.516583032165194,
+        "eval_min": 160.0,
+        "eval_max": 322.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 69.5,
+        "eval_std": 39.322385482063524,
+        "eval_min": 22.0,
+        "eval_max": 194.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 174.0,
+      "train_mean": 42.882,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 168.73333333333332,
+          "eval_std": 173.10804590069043,
+          "eval_min": 51.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.16666666666666666,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 244.26666666666668,
+          "eval_std": 150.576875899175,
+          "eval_min": 65.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.06666666666666667,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34401,
+      "episodes": 500,
+      "lr": 0.0001,
+      "time_sec": 3.328,
+      "weight_abs_mean": 0.5493799448013306,
+      "final_eval": {
+        "eval_mean": 244.26666666666668,
+        "eval_std": 150.576875899175,
+        "eval_min": 65.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.06666666666666667,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 58.63333333333333,
+        "eval_std": 27.466929610391883,
+        "eval_min": 22.0,
+        "eval_max": 126.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 118.0,
+      "train_mean": 22.372,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 9.366666666666667,
+          "eval_std": 0.6046119049072349,
+          "eval_min": 8.0,
+          "eval_max": 10.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 196.93333333333334,
+          "eval_std": 136.54619080085033,
+          "eval_min": 57.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.06666666666666667,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34402,
+      "episodes": 500,
+      "lr": 0.0001,
+      "time_sec": 1.759,
+      "weight_abs_mean": 0.6222447156906128,
+      "final_eval": {
+        "eval_mean": 196.93333333333334,
+        "eval_std": 136.54619080085033,
+        "eval_min": 57.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.06666666666666667,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 34.7,
+        "eval_std": 13.945489115361521,
+        "eval_min": 15.0,
+        "eval_max": 75.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 204.0,
+      "train_mean": 38.85,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 130.23333333333332,
+          "eval_std": 73.88941436738794,
+          "eval_min": 53.0,
+          "eval_max": 372.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 304.06666666666666,
+          "eval_std": 95.6381839132374,
+          "eval_min": 146.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34403,
+      "episodes": 500,
+      "lr": 0.0001,
+      "time_sec": 3.022,
+      "weight_abs_mean": 0.47242748737335205,
+      "final_eval": {
+        "eval_mean": 304.06666666666666,
+        "eval_std": 95.6381839132374,
+        "eval_min": 146.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.03333333333333333,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 65.56666666666666,
+        "eval_std": 38.78804225817826,
+        "eval_min": 18.0,
+        "eval_max": 159.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 167.0,
+      "train_mean": 34.434,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 233.43333333333334,
+          "eval_std": 35.72084669893603,
+          "eval_min": 165.0,
+          "eval_max": 343.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 354.6,
+          "eval_std": 90.15638265443735,
+          "eval_min": 199.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.06666666666666667,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34404,
+      "episodes": 500,
+      "lr": 0.0001,
+      "time_sec": 2.653,
+      "weight_abs_mean": 0.6522049903869629,
+      "final_eval": {
+        "eval_mean": 354.6,
+        "eval_std": 90.15638265443735,
+        "eval_min": 199.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.06666666666666667,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 74.36666666666666,
+        "eval_std": 34.735652513743794,
+        "eval_min": 26.0,
+        "eval_max": 140.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 160,
+      "train_best": 500.0,
+      "train_mean": 107.906,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 142.83333333333334,
+          "eval_std": 80.98069042816456,
+          "eval_min": 56.0,
+          "eval_max": 320.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 250.46666666666667,
+          "eval_std": 100.64085761867405,
+          "eval_min": 124.0,
+          "eval_max": 485.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34400,
+      "episodes": 500,
+      "lr": 0.001,
+      "time_sec": 8.215,
+      "weight_abs_mean": 2.7176175117492676,
+      "final_eval": {
+        "eval_mean": 250.46666666666667,
+        "eval_std": 100.64085761867405,
+        "eval_min": 124.0,
+        "eval_max": 485.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 161.1,
+        "eval_std": 47.63566590976416,
+        "eval_min": 100.0,
+        "eval_max": 275.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 92,
+      "train_best": 500.0,
+      "train_mean": 221.284,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 322.26666666666665,
+          "eval_std": 125.99601404630052,
+          "eval_min": 130.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.1,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 25.5,
+          "eval_std": 6.349540665801477,
+          "eval_min": 12.0,
+          "eval_max": 38.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34401,
+      "episodes": 500,
+      "lr": 0.001,
+      "time_sec": 16.85,
+      "weight_abs_mean": 4.235452175140381,
+      "final_eval": {
+        "eval_mean": 25.5,
+        "eval_std": 6.349540665801477,
+        "eval_min": 12.0,
+        "eval_max": 38.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 27.566666666666666,
+        "eval_std": 7.310646726217562,
+        "eval_min": 11.0,
+        "eval_max": 43.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 158,
+      "train_best": 500.0,
+      "train_mean": 88.592,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 391.43333333333334,
+          "eval_std": 85.32982414659536,
+          "eval_min": 262.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.23333333333333334,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 9.566666666666666,
+          "eval_std": 0.4955356249106168,
+          "eval_min": 9.0,
+          "eval_max": 10.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34402,
+      "episodes": 500,
+      "lr": 0.001,
+      "time_sec": 6.863,
+      "weight_abs_mean": 3.686854600906372,
+      "final_eval": {
+        "eval_mean": 9.566666666666666,
+        "eval_std": 0.4955356249106168,
+        "eval_min": 9.0,
+        "eval_max": 10.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 10.9,
+        "eval_std": 2.9137604568666933,
+        "eval_min": 8.0,
+        "eval_max": 23.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 142,
+      "train_best": 500.0,
+      "train_mean": 134.61,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": 9.566666666666666,
+          "eval_std": 0.4955356249106168,
+          "eval_min": 9.0,
+          "eval_max": 10.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34403,
+      "episodes": 500,
+      "lr": 0.001,
+      "time_sec": 10.318,
+      "weight_abs_mean": 3.8973355293273926,
+      "final_eval": {
+        "eval_mean": 9.566666666666666,
+        "eval_std": 0.4955356249106168,
+        "eval_min": 9.0,
+        "eval_max": 10.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 14.433333333333334,
+        "eval_std": 5.765895902247591,
+        "eval_min": 9.0,
+        "eval_max": 31.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 163,
+      "train_best": 500.0,
+      "train_mean": 196.286,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 500.0,
+          "eval_std": 0.0,
+          "eval_min": 500.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": 358.6,
+          "eval_std": 104.85278568863426,
+          "eval_min": 174.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.13333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34404,
+      "episodes": 500,
+      "lr": 0.001,
+      "time_sec": 15.07,
+      "weight_abs_mean": 4.526692867279053,
+      "final_eval": {
+        "eval_mean": 358.6,
+        "eval_std": 104.85278568863426,
+        "eval_min": 174.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.13333333333333333,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 274.23333333333335,
+        "eval_std": 74.05074086207526,
+        "eval_min": 175.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.03333333333333333,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": null,
+      "train_best": 422.0,
+      "train_mean": 124.368,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 121.36666666666666,
+          "eval_std": 16.324793685951715,
+          "eval_min": 93.0,
+          "eval_max": 156.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 204.7,
+          "eval_std": 108.21495583636612,
+          "eval_min": 81.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34400,
+      "episodes": 500,
+      "lr": 0.01,
+      "time_sec": 9.471,
+      "weight_abs_mean": 8.338190078735352,
+      "final_eval": {
+        "eval_mean": 204.7,
+        "eval_std": 108.21495583636612,
+        "eval_min": 81.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.03333333333333333,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 160.86666666666667,
+        "eval_std": 85.6215445369265,
+        "eval_min": 76.0,
+        "eval_max": 356.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 413,
+      "train_best": 500.0,
+      "train_mean": 30.892,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 9.533333333333333,
+          "eval_std": 0.4988876515698589,
+          "eval_min": 9.0,
+          "eval_max": 10.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 129.63333333333333,
+          "eval_std": 64.56701084059017,
+          "eval_min": 53.0,
+          "eval_max": 269.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34401,
+      "episodes": 500,
+      "lr": 0.01,
+      "time_sec": 2.383,
+      "weight_abs_mean": 9.265512466430664,
+      "final_eval": {
+        "eval_mean": 129.63333333333333,
+        "eval_std": 64.56701084059017,
+        "eval_min": 53.0,
+        "eval_max": 269.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 90.3,
+        "eval_std": 29.332746206245332,
+        "eval_min": 57.0,
+        "eval_max": 193.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 187,
+      "train_best": 500.0,
+      "train_mean": 86.364,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 78.63333333333334,
+          "eval_std": 14.515470674039094,
+          "eval_min": 55.0,
+          "eval_max": 126.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 107.33333333333333,
+          "eval_std": 17.328845572884795,
+          "eval_min": 76.0,
+          "eval_max": 139.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34402,
+      "episodes": 500,
+      "lr": 0.01,
+      "time_sec": 6.59,
+      "weight_abs_mean": 9.691783905029297,
+      "final_eval": {
+        "eval_mean": 107.33333333333333,
+        "eval_std": 17.328845572884795,
+        "eval_min": 76.0,
+        "eval_max": 139.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 98.66666666666667,
+        "eval_std": 29.78739479862059,
+        "eval_min": 61.0,
+        "eval_max": 174.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 292,
+      "train_best": 500.0,
+      "train_mean": 111.27,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 155.86666666666667,
+          "eval_std": 67.77646264662157,
+          "eval_min": 65.0,
+          "eval_max": 303.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 400.43333333333334,
+          "eval_std": 59.16907037370867,
+          "eval_min": 271.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.06666666666666667,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34403,
+      "episodes": 500,
+      "lr": 0.01,
+      "time_sec": 8.502,
+      "weight_abs_mean": 9.901230812072754,
+      "final_eval": {
+        "eval_mean": 400.43333333333334,
+        "eval_std": 59.16907037370867,
+        "eval_min": 271.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.06666666666666667,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 383.76666666666665,
+        "eval_std": 89.96135590105095,
+        "eval_min": 212.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.23333333333333334,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 376,
+      "train_best": 500.0,
+      "train_mean": 148.274,
+      "checkpoints": {
+        "200": {
+          "eval_mean": 180.56666666666666,
+          "eval_std": 65.93617284077753,
+          "eval_min": 86.0,
+          "eval_max": 344.0,
+          "n_eval": 30,
+          "share_at_cap": 0.0,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": 266.4,
+          "eval_std": 120.48806303254,
+          "eval_min": 99.0,
+          "eval_max": 500.0,
+          "n_eval": 30,
+          "share_at_cap": 0.03333333333333333,
+          "success": 0
+        }
+      },
+      "env": "CartPole-v1",
+      "algorithm": "policy_gradient",
+      "group": "pg",
+      "seed": 34404,
+      "episodes": 500,
+      "lr": 0.01,
+      "time_sec": 11.35,
+      "weight_abs_mean": 11.829233169555664,
+      "final_eval": {
+        "eval_mean": 266.4,
+        "eval_std": 120.48806303254,
+        "eval_min": 99.0,
+        "eval_max": 500.0,
+        "n_eval": 30,
+        "share_at_cap": 0.03333333333333333,
+        "success": 0
+      },
+      "stochastic_eval": {
+        "eval_mean": 175.7,
+        "eval_std": 70.98269742221223,
+        "eval_min": 96.0,
+        "eval_max": 322.0,
+        "n_eval": 30,
+        "share_at_cap": 0.0,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 21,
+      "train_best": -65.0,
+      "train_mean": -438.786,
+      "checkpoints": {
+        "100": {
+          "eval_mean": -93.5,
+          "eval_std": 19.777512482615197,
+          "eval_min": -159.0,
+          "eval_max": -79.0,
+          "n_eval": 20,
+          "share_at_cap": 0.8,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": -99.7,
+          "eval_std": 34.22586741048355,
+          "eval_min": -241.0,
+          "eval_max": -75.0,
+          "n_eval": 20,
+          "share_at_cap": 0.8,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": -96.6,
+          "eval_std": 50.15216844763544,
+          "eval_min": -275.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 0.75,
+          "success": 1
+        }
+      },
+      "env": "Acrobot-v1",
+      "algorithm": "random_search",
+      "group": "rs_acrobot",
+      "seed": 34500,
+      "episodes": 1000,
+      "time_sec": 47.986,
+      "final_eval": {
+        "eval_mean": -96.6,
+        "eval_std": 50.15216844763544,
+        "eval_min": -275.0,
+        "eval_max": -65.0,
+        "n_eval": 20,
+        "share_at_cap": 0.75,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 12,
+      "train_best": -64.0,
+      "train_mean": -439.49,
+      "checkpoints": {
+        "100": {
+          "eval_mean": -97.9,
+          "eval_std": 30.449794744792616,
+          "eval_min": -192.0,
+          "eval_max": -66.0,
+          "n_eval": 20,
+          "share_at_cap": 0.7,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": -97.9,
+          "eval_std": 30.449794744792616,
+          "eval_min": -192.0,
+          "eval_max": -66.0,
+          "n_eval": 20,
+          "share_at_cap": 0.7,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": -97.9,
+          "eval_std": 30.449794744792616,
+          "eval_min": -192.0,
+          "eval_max": -66.0,
+          "n_eval": 20,
+          "share_at_cap": 0.7,
+          "success": 1
+        }
+      },
+      "env": "Acrobot-v1",
+      "algorithm": "random_search",
+      "group": "rs_acrobot",
+      "seed": 34501,
+      "episodes": 1000,
+      "time_sec": 48.007,
+      "final_eval": {
+        "eval_mean": -97.9,
+        "eval_std": 30.449794744792616,
+        "eval_min": -192.0,
+        "eval_max": -66.0,
+        "n_eval": 20,
+        "share_at_cap": 0.7,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 41,
+      "train_best": -65.0,
+      "train_mean": -440.164,
+      "checkpoints": {
+        "100": {
+          "eval_mean": -88.4,
+          "eval_std": 13.036103712382776,
+          "eval_min": -114.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 0.9,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": -88.4,
+          "eval_std": 13.036103712382776,
+          "eval_min": -114.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 0.9,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": -88.4,
+          "eval_std": 13.036103712382776,
+          "eval_min": -114.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 0.9,
+          "success": 1
+        }
+      },
+      "env": "Acrobot-v1",
+      "algorithm": "random_search",
+      "group": "rs_acrobot",
+      "seed": 34502,
+      "episodes": 1000,
+      "time_sec": 47.98,
+      "final_eval": {
+        "eval_mean": -88.4,
+        "eval_std": 13.036103712382776,
+        "eval_min": -114.0,
+        "eval_max": -65.0,
+        "n_eval": 20,
+        "share_at_cap": 0.9,
+        "success": 1
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 74,
+      "train_best": -64.0,
+      "train_mean": -442.447,
+      "checkpoints": {
+        "100": {
+          "eval_mean": -83.9,
+          "eval_std": 12.790230646864817,
+          "eval_min": -110.0,
+          "eval_max": -64.0,
+          "n_eval": 20,
+          "share_at_cap": 0.9,
+          "success": 1
+        },
+        "500": {
+          "eval_mean": -435.7,
+          "eval_std": 153.06472487153923,
+          "eval_min": -500.0,
+          "eval_max": -71.0,
+          "n_eval": 20,
+          "share_at_cap": 0.15,
+          "success": 0
+        },
+        "1000": {
+          "eval_mean": -128.75,
+          "eval_std": 124.68876252493646,
+          "eval_min": -500.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 0.75,
+          "success": 0
+        }
+      },
+      "env": "Acrobot-v1",
+      "algorithm": "random_search",
+      "group": "rs_acrobot",
+      "seed": 34503,
+      "episodes": 1000,
+      "time_sec": 48.639,
+      "final_eval": {
+        "eval_mean": -128.75,
+        "eval_std": 124.68876252493646,
+        "eval_min": -500.0,
+        "eval_max": -65.0,
+        "n_eval": 20,
+        "share_at_cap": 0.75,
+        "success": 0
+      },
+      "selected": "final"
+    },
+    {
+      "solved_at": 12,
+      "train_best": -64.0,
+      "train_mean": -431.502,
+      "checkpoints": {
+        "100": {
+          "eval_mean": -308.15,
+          "eval_std": 195.09722576192618,
+          "eval_min": -500.0,
+          "eval_max": -80.0,
+          "n_eval": 20,
+          "share_at_cap": 0.3,
+          "success": 0
+        },
+        "500": {
+          "eval_mean": -80.2,
+          "eval_std": 9.484724561103501,
+          "eval_min": -95.0,
+          "eval_max": -65.0,
+          "n_eval": 20,
+          "share_at_cap": 1.0,
+          "success": 1
+        },
+        "1000": {
+          "eval_mean": -81.05,
+          "eval_std": 13.883353341322117,
+          "eval_min": -106.0,
+          "eval_max": -64.0,
+          "n_eval": 20,
+          "share_at_cap": 0.9,
+          "success": 1
+        }
+      },
+      "env": "Acrobot-v1",
+      "algorithm": "random_search",
+      "group": "rs_acrobot",
+      "seed": 34504,
+      "episodes": 1000,
+      "time_sec": 45.786,
+      "final_eval": {
+        "eval_mean": -81.05,
+        "eval_std": 13.883353341322117,
+        "eval_min": -106.0,
+        "eval_max": -64.0,
+        "n_eval": 20,
+        "share_at_cap": 0.9,
+        "success": 1
+      },
+      "selected": "final"
+    }
+  ]
+}
